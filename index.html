@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PLANO ALIMENTAR 30 DIAS - PERSONALIZADO</title>
+    <style>
+        :root {
+            --primary: #588b43; 
+            --accent: #e67e22;  
+            --dark: #2c3e50;
+            --light: #f4f7f6;
+        }
+
+        body {
+            font-family: 'Arial Black', Gadget, sans-serif;
+            margin: 0; padding: 0; background-color: #fff; color: var(--dark); line-height: 1.4;
+            text-align: center;
+        }
+
+        /* Barra de Urgência Máxima */
+        .urgency-bar {
+            background: #ff0000; color: white; padding: 12px;
+            font-size: 14px; font-weight: bold; text-transform: uppercase;
+            animation: blinker 1.5s linear infinite;
+        }
+        @keyframes blinker { 50% { opacity: 0; } }
+
+        .container { max-width: 1000px; margin: 0 auto; padding: 20px; }
+
+        header { padding: 40px 20px; }
+        
+        h1 { font-size: 2.8rem; margin-bottom: 10px; color: #1a1a1a; line-height: 1.1; }
+        h1 span { color: var(--primary); }
+
+        .sub-headline { font-size: 1.3rem; color: #444; margin-bottom: 30px; font-family: Arial, sans-serif; }
+
+        .main-img {
+            width: 100%; max-width: 600px; border-radius: 15px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.2); margin-bottom: 30px;
+        }
+
+        /* Caixa de Comparação de Preço */
+        .comparison-box {
+            background: #f9f9f9; border: 3px dashed #ccc; padding: 25px;
+            border-radius: 15px; margin: 30px auto; max-width: 500px;
+        }
+        .old-price { font-size: 1.2rem; color: #999; text-decoration: line-through; }
+        .new-price { font-size: 3.5rem; color: var(--primary); font-weight: bold; margin: 10px 0; }
+
+        /* Botão Pulsante */
+        .btn-cta {
+            background: #27ae60; color: white; padding: 25px 50px;
+            font-size: 1.8rem; text-decoration: none; border-radius: 50px;
+            font-weight: bold; display: inline-block; transition: 0.3s;
+            box-shadow: 0 10px 20px rgba(39, 174, 96, 0.4);
+            animation: pulse 1.5s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.08); }
+            100% { transform: scale(1); }
+        }
+
+        /* FAQ */
+        .faq { margin: 50px 0; text-align: left; background: var(--light); padding: 30px; border-radius: 15px; }
+        .faq h2 { text-align: center; color: var(--primary); }
+        .faq-item { margin-bottom: 20px; border-bottom: 1px solid #ddd; padding-bottom: 10px; }
+        .faq-item b { display: block; font-size: 1.1rem; color: var(--dark); }
+
+        /* Cronômetro Regressivo */
+        .timer-box { font-size: 22px; font-weight: bold; color: #ff0000; margin: 20px 0; }
+
+        /* Popup de Venda */
+        #sale-notification {
+            position: fixed; bottom: 20px; left: 20px; background: white;
+            padding: 15px; border-radius: 10px; box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            display: flex; align-items: center; gap: 12px; z-index: 9999;
+            transition: 0.5s; transform: translateY(200%); border-left: 6px solid var(--primary);
+        }
+        #sale-notification.show { transform: translateY(0); }
+
+        footer { padding: 30px; font-size: 12px; color: #999; border-top: 1px solid #eee; margin-top: 40px; }
+    </style>
+</head>
+<body>
+
+    <div class="urgency-bar">⚠️ AVISO: Apenas 7 vagas disponíveis para montagem de plano hoje!</div>
+
+    <header class="container">
+        <h1>PLANO ALIMENTAR: <span>30 DIAS</span> PARA SEU NOVO CORPO</h1>
+        <p class="sub-headline">Nada de dietas prontas. Nós analisamos seus dados e montamos o seu protocolo individual um por um.</p>
+        
+        <img src="https://i.imgur.com/5triAtQ.png" alt="Plano Alimentar" class="main-img">
+
+        <div class="timer-box">A OFERTA EXPIRA EM: <span id="time">15:00</span></div>
+
+        <div class="comparison-box">
+            <p class="old-price">Consulta Nutricionista: R$ 350,00</p>
+            <p style="margin:0; font-weight:bold;">Seu investimento hoje:</p>
+            <p class="new-price">R$ 49,90</p>
+            <a href="https://pay.hotmart.com/H98978050J?off=cpd5khfa" class="btn-cta">QUERO MEU PLANO AGORA!</a>
+            <p style="margin-top:15px; font-size:12px;">✅ Pagamento Seguro via Hotmart</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="faq">
+            <h2>Perguntas Frequentes</h2>
+            <div class="faq-item">
+                <b>Como recebo meu plano?</b>
+                <p>Após a compra, você responde um questionário rápido. Nossa equipe analisa seus dados e envia o plano personalizado para o seu e-mail.</p>
+            </div>
+            <div class="faq-item">
+                <b>E se eu não gostar de algum alimento?</b>
+                <p>No questionário você nos diz o que detesta comer. Além disso, enviamos um Guia de Substituições para você ter liberdade total.</p>
+            </div>
+            <div class="faq-item">
+                <b>Tem garantia?</b>
+                <p>Sim! Você tem 7 dias de garantia total. Se não gostar, devolvemos seu dinheiro sem burocracia.</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>Este site não é do Facebook ou Google. Seus resultados dependem da sua dedicação. Sempre consulte um médico.</p>
+    </footer>
+
+    <div id="sale-notification">
+        <div style="background:var(--primary); color:white; border-radius:50%; width:30px; height:30px; line-height:30px; font-weight:bold;">✓</div>
+        <div style="text-align:left; font-size:13px; font-family: Arial, sans-serif;">
+            <span id="buyer-name">Ricardo</span> de <span id="buyer-city">São Paulo</span>
+            <b style="display:block; color:var(--primary)">Acabou de adquirir o Plano!</b>
+        </div>
+    </div>
+
+    <script>
+        // Cronômetro
+        function startTimer(duration, display) {
+            var timer = duration, minutes, seconds;
+            setInterval(function () {
+                minutes = parseInt(timer / 60, 10);
+                seconds = parseInt(timer % 60, 10);
+                display.textContent = (minutes < 10 ? "0" + minutes : minutes) + ":" + (seconds < 10 ? "0" + seconds : seconds);
+                if (--timer < 0) timer = duration;
+            }, 1000);
+        }
+
+        // Popups
+        const names = ["Juliana", "Marcos", "Fernanda", "Ricardo", "Ana Paula", "Bruno", "Carla", "Diego", "Larissa", "Thiago"];
+        const cities = ["São Paulo", "Rio de Janeiro", "Curitiba", "Belo Horizonte", "Salvador", "Brasília"];
+        
+        function showPop() {
+            document.getElementById('buyer-name').innerText = names[Math.floor(Math.random() * names.length)];
+            document.getElementById('buyer-city').innerText = cities[Math.floor(Math.random() * cities.length)];
+            const pop = document.getElementById('sale-notification');
+            pop.classList.add('show');
+            setTimeout(() => pop.classList.remove('show'), 5000);
+        }
+
+        window.onload = function () {
+            startTimer(60 * 15, document.querySelector('#time'));
+            setTimeout(() => {
+                showPop();
+                setInterval(showPop, 12000);
+            }, 4000);
+        };
+    </script>
+</body>
+</html>
